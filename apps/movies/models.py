@@ -26,6 +26,7 @@ class Movie(BaseModel):
     description = models.TextField(blank=True, null=True)
     age_restriction = models.PositiveSmallIntegerField(default=0)
     year = models.IntegerField(blank = True, null = True)
+    release_year = models.IntegerField(null=True, blank=True)
     
     
     
